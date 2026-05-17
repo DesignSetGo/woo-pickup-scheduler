@@ -1,0 +1,14 @@
+<!-- AUTO-GENERATED from packages/astro/src/packs/woo/components/PickupScheduler. Edit there, then run: npm --prefix packages/astro run gen -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local Pickup Scheduler</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+<section class="pickup" data-dsgo-component="woo-pickup-scheduler" data-dsgo-props="{}" aria-live="polite"> <h2 class="pickup__heading" data-bind="heading"></h2> <p class="pickup__intro" data-bind="intro"></p> <div class="pickup__day-picker" data-bind="days"></div> <div class="pickup__slots" data-bind="slots" hidden> <p class="pickup__slots-label" data-bind="slots_label"></p> <ul class="pickup__slot-list" data-bind="slot_list"></ul> </div> <form class="pickup__form" data-bind="form" hidden> <p class="pickup__selected" data-bind="selected"></p> <fieldset class="field"> <label class="field__label" for="name" data-bind="name_label"></label> <input class="field__text" id="name" name="name" type="text" required maxlength="120"> </fieldset> <fieldset class="field"> <label class="field__label" for="email" data-bind="email_label"></label> <input class="field__text" id="email" name="email" type="email" required maxlength="200"> </fieldset> <fieldset class="field"> <label class="field__label" for="order_ref" data-bind="order_label"></label> <input class="field__text" id="order_ref" name="order_ref" type="text" maxlength="60" data-bind-attr="placeholder:order_placeholder"> </fieldset> <button class="pickup__submit" type="submit" data-bind="submit"></button> <p class="pickup__error" data-bind="error" hidden></p> </form> <div class="pickup__thanks" data-bind="thanks" hidden> <p data-bind="thanks_body"></p> </div> </section> 
+    <script src="./app.js" defer></script>
+  </body>
+</html>

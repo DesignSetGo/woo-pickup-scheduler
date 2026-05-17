@@ -1,0 +1,32 @@
+{
+  "manifest_version": 1,
+  "id": "woo-pickup-scheduler",
+  "name": "Local Pickup Scheduler",
+  "description": "Calendar widget for storefront orders fulfilled in person. Customer picks a slot; admin gets a booking.",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "isolation": "iframe",
+  "display": {
+    "modes": [
+      "block",
+      "page"
+    ],
+    "default": "block"
+  },
+  "permissions": {
+    "read": [
+      "email"
+    ],
+    "write": []
+  },
+  "email": {
+    "recipients": [
+      "admin"
+    ]
+  },
+  "runtime": {
+    "sandbox": "strict",
+    "external_origins": []
+  },
+  "bundleDefaults": {}
+}
